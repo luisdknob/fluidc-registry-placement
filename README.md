@@ -95,6 +95,14 @@ All six one-registry configurations reproduced the archived report records on `m
 }
 ```
 
+## Related Artifacts
+
+Other reproducibility packages from this research line:
+
+- [infrastructure-aware-edge-scheduling](https://github.com/luisdknob/infrastructure-aware-edge-scheduling): ISCC 2021, Infrastructure Aware container scheduling for edge computing.
+- [dlsla-edge-scheduling](https://github.com/luisdknob/dlsla-edge-scheduling): UCC 2021, a multi-objective genetic scheduler for deployment latency SLAs.
+- [sdn-scada-multipath](https://github.com/luisdknob/sdn-scada-multipath): IM 2015, an SDN multipath controller for SCADA anti-eavesdropping.
+
 ## License
 
 The code is released under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE).

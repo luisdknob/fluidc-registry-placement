@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Community-based Placement of Registries to Speed Up Application Deployment on Edge Computing"
+type: software
+authors:
+  - family-names: "Dias Knob"
+    given-names: "Luis Augusto"
+  - family-names: "Faticanti"
+    given-names: "Francescomaria"
+  - family-names: "Ferreto"
+    given-names: "Tiago"
+  - family-names: "Siracusa"
+    given-names: "Domenico"
+repository-code: "https://github.com/luisdknob/fluidc-registry-placement"
+url: "https://doi.org/10.1109/IC2E52221.2021.00029"
+license: Apache-2.0
+keywords:
+  - container registry
+  - edge computing
+  - container placement
+  - fluid communities
+  - reproducibility
+preferred-citation:
+  type: conference-paper
+  title: "Community-based Placement of Registries to Speed Up Application Deployment on Edge Computing"
+  authors:
+    - family-names: "Dias Knob"
+      given-names: "Luis Augusto"
+    - family-names: "Faticanti"
+      given-names: "Francescomaria"
+    - family-names: "Ferreto"
+      given-names: "Tiago"
+    - family-names: "Siracusa"
+      given-names: "Domenico"
+  year: 2021
+  collection-title: "2021 IEEE International Conference on Cloud Engineering (IC2E)"
+  conference:
+    name: "2021 IEEE International Conference on Cloud Engineering (IC2E)"
+  start: 147
+  end: 153
+  publisher:
+    name: "IEEE"
+  doi: "10.1109/IC2E52221.2021.00029"
+  url: "https://doi.org/10.1109/IC2E52221.2021.00029"
