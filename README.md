@@ -4,7 +4,7 @@ This repository contains the ContainerSim experiments for IC2E 2021. The study u
 
 Luis Augusto Dias Knob, Francescomaria Faticanti, Tiago Ferreto, and Domenico Siracusa (2021). *Community-based Placement of Registries to Speed Up Application Deployment on Edge Computing*. IEEE International Conference on Cloud Engineering. [Paper](https://doi.org/10.1109/IC2E52221.2021.00029)
 
-[IC2E 2021 project page and reproduction guide](https://luisdknob.github.io/projects/ic2e-2021/).
+[IC2E 2021 project page and reproduction guide](https://luisdknob.github.io/projects/OS-AI/ic2e-2021/).
 
 ## Release Note
 
